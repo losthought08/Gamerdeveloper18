@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @Gamerdeveloper18
+- 👋 Hi, I’m @losthought
 - 👀 I’m interested in coding...
-- 🌱 I’m currently learning .in grade 9th..
+- 🌱 I’m currently learning .in grade 12th..
 - 💞️ I’m looking to collaborate on . someone..
 - 📫 How to reach me ...
 
